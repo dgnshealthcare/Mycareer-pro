@@ -1,0 +1,9 @@
+{
+  "name": "MyCareer Pro — Career Workspace",
+  "short_name": "MyCareer",
+  "description": "Personal Career Operating System dengan REST API Google Apps Script",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#5B4BE5"
+}

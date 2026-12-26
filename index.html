@@ -1,0 +1,1532 @@
+﻿<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <base target="_top">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>MyCareer — Personal Career Workspace</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="manifest" href="./manifest.json">
+  <meta name="theme-color" content="#5B4BE5">
+  <link rel="stylesheet" href="./css/app.css?v=2.0.0">
+</head>
+<body>
+
+  <!-- ======================= SVG ICON SPRITE (LUCIDE STYLE) ======================= -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="svg-sprite" aria-hidden="true" style="display:none">
+    <symbol id="ic-briefcase" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><path d="M2 13h20"/></symbol>
+    <symbol id="ic-grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
+    <symbol id="ic-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.35-4.35"/></symbol>
+    <symbol id="ic-kanban" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16"/><path d="M15 4v16"/></symbol>
+    <symbol id="ic-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 20a8 8 0 0 1 16 0"/></symbol>
+    <symbol id="ic-sparkles" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2z"/><path d="M19 3v4M21 5h-4"/></symbol>
+    <symbol id="ic-languages" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></symbol>
+    <symbol id="ic-file" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 13h8M8 17h5"/></symbol>
+    <symbol id="ic-wallet" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="14" rx="2"/><path d="M16 13h2"/><path d="M2 10h20"/></symbol>
+    <symbol id="ic-calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></symbol>
+    <symbol id="ic-bar-chart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18"/><rect x="5" y="10" width="3.5" height="7" rx="1"/><rect x="10.25" y="5" width="3.5" height="12" rx="1"/><rect x="15.5" y="12" width="3.5" height="5" rx="1"/></symbol>
+    <symbol id="ic-settings" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.09a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.09a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></symbol>
+    <symbol id="ic-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol>
+    <symbol id="ic-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></symbol>
+    <symbol id="ic-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></symbol>
+    <symbol id="ic-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="ic-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+    <symbol id="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></symbol>
+    <symbol id="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+    <symbol id="ic-external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M10 14 20 4"/><path d="M20 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="ic-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></symbol>
+    <symbol id="ic-upload" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m17 8-5-5-5 5"/><path d="M12 3v12"/></symbol>
+    <symbol id="ic-edit" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></symbol>
+    <symbol id="ic-trash" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18"/><path d="M8 6V4a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v2"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/></symbol>
+    <symbol id="ic-video" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="m16 10 6-3v10l-6-3z"/></symbol>
+    <symbol id="ic-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="ic-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="ic-zap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h8l-1 8 10-12h-8l1-8z"/></symbol>
+    <symbol id="ic-send" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></symbol>
+    <symbol id="ic-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+    <symbol id="ic-chevron-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></symbol>
+    <symbol id="ic-chevron-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></symbol>
+    <symbol id="ic-map-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="ic-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v4M12 16h.01"/></symbol>
+    <symbol id="ic-refresh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 0 1-15 6.7L3 16"/><path d="M3 12a9 9 0 0 1 15-6.7L21 8"/><path d="M21 3v5h-5M3 21v-5h5"/></symbol>
+    <symbol id="ic-swap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m16 3 4 4-4 4"/><path d="M20 7H4"/><path d="m8 21-4-4 4-4"/><path d="M4 17h16"/></symbol>
+    <symbol id="ic-folder" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
+    <symbol id="ic-cloud" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19a4.5 4.5 0 0 0 .9-8.9A6 6 0 0 0 6.5 9 4 4 0 0 0 7 17h10.5"/><path d="m12 12-3 3h6l-3-3z"/></symbol>
+    <symbol id="ic-backspace" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M21 6H9l-6 6 6 6h12a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2z"/><path d="m12 9 6 6M18 9l-6 6"/></symbol>
+    <symbol id="ic-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="ic-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="ic-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="ic-table" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 10v10M15 10v10"/></symbol>
+    <symbol id="ic-bookmark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></symbol>
+    <symbol id="ic-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2 20a7 7 0 0 1 14 0"/><circle cx="17" cy="9" r="2.5"/><path d="M18 14a5 5 0 0 1 4 6"/></symbol>
+    <symbol id="ic-database" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></symbol>
+    <symbol id="ic-check-circle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="ic-camera" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></symbol>
+    <symbol id="ic-more" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/></symbol>
+    <symbol id="ic-sliders" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="2" y1="14" x2="6" y2="14"/><line x1="10" y1="8" x2="14" y2="8"/><line x1="18" y1="16" x2="22" y2="16"/></symbol>
+  </svg>
+
+  <!-- ======================= LAYAR KUNCI PIN 6 DIGIT ======================= -->
+  <div id="pinScreen" class="pin-screen" role="dialog" aria-modal="true" aria-labelledby="pinTitle">
+    <div class="pin-orb pin-orb-blue" aria-hidden="true"></div>
+    <div class="pin-orb pin-orb-pink" aria-hidden="true"></div>
+    <div class="pin-orb pin-orb-yellow" aria-hidden="true"></div>
+    <div class="pin-orb pin-orb-lavender" aria-hidden="true"></div>
+
+    <div class="pin-card">
+      <div class="pin-brand">
+        <div class="brand-mark"><svg class="ico"><use href="#ic-lock"/></svg></div>
+        <div>
+          <div class="brand-title">MyCareer</div>
+          <div class="brand-sub">Career Workspace</div>
+        </div>
+      </div>
+
+      <h1 id="pinTitle" class="pin-title">Masukkan PIN Keamanan</h1>
+      <p id="pinSubtitle" class="pin-subtitle">Lindungi data lamaran dan dokumen pribadimu</p>
+
+      <div id="pinDots" class="pin-dots" aria-live="polite" aria-label="Indikator 6 digit PIN">
+        <span class="pin-dot"></span>
+        <span class="pin-dot"></span>
+        <span class="pin-dot"></span>
+        <span class="pin-dot"></span>
+        <span class="pin-dot"></span>
+        <span class="pin-dot"></span>
+      </div>
+
+      <div class="pin-input-wrap">
+        <input id="pinTextInput" class="pin-text-input" type="password" inputmode="numeric" pattern="[0-9]*" maxlength="6" autocomplete="one-time-code" placeholder="Ketik 6 digit PIN" aria-label="Ketik 6 digit PIN" oninput="onPinTextInput(this)">
+        <button type="button" id="pinEyeBtn" class="pin-eye-btn" onclick="togglePinVisibility()" aria-label="Tampilkan atau sembunyikan PIN" title="Tampilkan/Sembunyikan PIN">
+          <svg class="ico ico-sm"><use href="#ic-eye"/></svg>
+        </button>
+      </div>
+
+      <div id="pinErrorMsg" class="pin-error hidden" role="alert"></div>
+      <div id="pinLockBanner" class="pin-lock-banner hidden" role="alert">
+        <svg class="ico ico-sm"><use href="#ic-clock"/></svg>
+        <span id="pinLockText">Aplikasi terkunci sementara.</span>
+      </div>
+
+      <div class="pin-keypad" role="group" aria-label="Tombol angka PIN">
+        <button type="button" class="pin-key" onclick="pinPress('1')">1</button>
+        <button type="button" class="pin-key" onclick="pinPress('2')">2</button>
+        <button type="button" class="pin-key" onclick="pinPress('3')">3</button>
+        <button type="button" class="pin-key" onclick="pinPress('4')">4</button>
+        <button type="button" class="pin-key" onclick="pinPress('5')">5</button>
+        <button type="button" class="pin-key" onclick="pinPress('6')">6</button>
+        <button type="button" class="pin-key" onclick="pinPress('7')">7</button>
+        <button type="button" class="pin-key" onclick="pinPress('8')">8</button>
+        <button type="button" class="pin-key" onclick="pinPress('9')">9</button>
+        <div class="pin-key-spacer" aria-hidden="true"></div>
+        <button type="button" class="pin-key" onclick="pinPress('0')">0</button>
+        <button type="button" class="pin-key pin-key-back" onclick="pinBackspace()" aria-label="Hapus digit terakhir">
+          <svg class="ico"><use href="#ic-backspace"/></svg>
+        </button>
+      </div>
+
+      <div class="pin-footer">
+        <button type="button" class="btn-link" onclick="openModal('modalForgotPin')">Lupa PIN Keamanan?</button>
+        <div id="pinDemoHint" class="pin-demo-hint hidden">Mode pratinjau lokal aktif • Masukkan 6 angka apa saja untuk membuka (mis. 123456)</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================= SHELL UTAMA SPA ======================= -->
+  <div id="appShell" class="app-shell hidden">
+
+    <!-- Sidebar Kiri (Desktop ±15% / Tablet Icon Rail) -->
+    <aside class="sidebar" aria-label="Navigasi utama">
+      <div class="sidebar-top">
+        <a href="javascript:void(0)" class="brand" onclick="navigateTo('dashboard')">
+          <div class="brand-mark"><svg class="ico"><use href="#ic-briefcase"/></svg></div>
+          <div class="brand-text">
+            <span class="brand-title">MyCareer</span>
+            <span class="brand-sub">Career Workspace</span>
+          </div>
+        </a>
+
+        <nav class="nav-list">
+          <a href="javascript:void(0)" class="nav-item active" data-nav="dashboard" onclick="navigateTo('dashboard')" title="Dashboard">
+            <svg class="ico"><use href="#ic-grid"/></svg><span>Dashboard</span>
+          </a>
+          <a href="javascript:void(0)" class="nav-item" data-nav="cari" onclick="navigateTo('cari')" title="Cari Lowongan">
+            <svg class="ico"><use href="#ic-search"/></svg><span>Cari Lowongan</span>
+          </a>
+          <a href="javascript:void(0)" class="nav-item" data-nav="tracker" onclick="navigateTo('tracker')" title="Tracker">
+            <svg class="ico"><use href="#ic-kanban"/></svg><span>Tracker</span>
+          </a>
+          <a href="javascript:void(0)" class="nav-item" data-nav="profil" onclick="navigateTo('profil')" title="Profil">
+            <svg class="ico"><use href="#ic-user"/></svg><span>Profil</span>
+          </a>
+          <a href="javascript:void(0)" class="nav-item" data-nav="tailoring" onclick="navigateTo('tailoring')" title="AI Tailoring">
+            <svg class="ico"><use href="#ic-sparkles"/></svg><span>AI Tailoring</span>
+          </a>
+          <a href="javascript:void(0)" class="nav-item" data-nav="dokumen" onclick="navigateTo('dokumen')" title="Dokumen">
+            <svg class="ico"><use href="#ic-file"/></svg><span>Dokumen</span>
+          </a>
+          <a href="javascript:void(0)" class="nav-item" data-nav="gaji" onclick="navigateTo('gaji')" title="Gaji">
+            <svg class="ico"><use href="#ic-wallet"/></svg><span>Gaji</span>
+          </a>
+          <a href="javascript:void(0)" class="nav-item" data-nav="interview" onclick="navigateTo('interview')" title="Interview">
+            <svg class="ico"><use href="#ic-calendar"/></svg><span>Interview</span>
+          </a>
+          <a href="javascript:void(0)" class="nav-item" data-nav="laporan" onclick="navigateTo('laporan')" title="Laporan">
+            <svg class="ico"><use href="#ic-bar-chart"/></svg><span>Laporan</span>
+          </a>
+          <a href="javascript:void(0)" class="nav-item" data-nav="pengaturan" onclick="navigateTo('pengaturan')" title="Pengaturan">
+            <svg class="ico"><use href="#ic-settings"/></svg><span>Pengaturan</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="sidebar-bottom">
+        <div class="promo-card">
+          <div class="promo-avatar" aria-hidden="true">
+            <svg class="ico"><use href="#ic-sparkles"/></svg>
+          </div>
+          <div class="promo-title">Kerja Remote</div>
+          <button type="button" class="btn-link promo-link" onclick="openModal('modalTips')">Pelajari Tips</button>
+        </div>
+
+        <button type="button" class="sidebar-action" onclick="toggleDarkMode()" aria-label="Ganti mode terang atau gelap" title="Mode Tampilan">
+          <svg class="ico" id="themeIconSvg"><use href="#ic-moon"/></svg>
+          <span id="themeLabel">Mode Gelap</span>
+        </button>
+        <button type="button" class="sidebar-action" onclick="lockAppNow()" aria-label="Kunci aplikasi sekarang" title="Kunci">
+          <svg class="ico"><use href="#ic-lock"/></svg>
+          <span>Kunci</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Konten Utama SPA -->
+    <main class="main-area" id="mainArea">
+      <!-- Bar status sinkronisasi latar belakang (non-blocking) -->
+      <div id="syncIndicator" class="sync-pill hidden" role="status" aria-live="polite">
+        <span class="sync-dot"></span><span id="syncText">Menyinkronkan...</span>
+      </div>
+
+      <!-- ================= 1. DASHBOARD ================= -->
+      <section id="sec-dashboard" class="spa-section active" aria-label="Dashboard">
+        <div class="dash-grid">
+          <!-- Kolom Tengah (55%) -->
+          <div class="dash-center">
+            <div class="hero-row">
+              <div class="hero-title-wrap">
+                <div class="deco-circle deco-blue" aria-hidden="true"></div>
+                <div class="deco-circle deco-pink" aria-hidden="true"></div>
+                <div class="deco-circle deco-yellow" aria-hidden="true"></div>
+                <h1 class="page-hero">Satu ruang untuk<br>langkah karier Anda</h1>
+              </div>
+              <div class="search-box">
+                <svg class="ico ico-muted"><use href="#ic-search"/></svg>
+                <input id="dashSearchInput" type="search" placeholder="Cari lowongan..." aria-label="Cari lowongan di dashboard" oninput="debouncedDashSearch()">
+              </div>
+            </div>
+
+            <!-- Tabs Filter Lowongan -->
+            <div class="underline-tabs" role="tablist" aria-label="Filter kartu lowongan">
+              <button type="button" class="u-tab active" data-dash-tab="populer" onclick="setDashTab('populer')">Populer hari ini</button>
+              <button type="button" class="u-tab" data-dash-tab="terbaru" onclick="setDashTab('terbaru')">Terbaru</button>
+              <button type="button" class="u-tab" data-dash-tab="tersimpan" onclick="setDashTab('tersimpan')">Tersimpan</button>
+            </div>
+
+            <!-- Carousel Kartu Lowongan (soft-blue & soft-pink) -->
+            <div id="dashJobsCarousel" class="jobs-carousel" aria-label="Daftar lowongan pilihan"></div>
+
+            <!-- Jadwal Interview -->
+            <div class="section-head mt-lg">
+              <div>
+                <h2 id="dashInterviewDate" class="section-title">Jadwal Interview Terdekat</h2>
+                <p class="section-sub">Agenda screening, interview user, dan diskusi offer</p>
+              </div>
+              <div class="carousel-arrows">
+                <button type="button" class="circle-btn" onclick="scrollInterviewCarousel(-1)" aria-label="Geser jadwal ke kiri">
+                  <svg class="ico ico-sm"><use href="#ic-chevron-left"/></svg>
+                </button>
+                <button type="button" class="circle-btn" onclick="scrollInterviewCarousel(1)" aria-label="Geser jadwal ke kanan">
+                  <svg class="ico ico-sm"><use href="#ic-chevron-right"/></svg>
+                </button>
+              </div>
+            </div>
+            <div id="dashInterviewsCarousel" class="interviews-carousel"></div>
+
+            <!-- KPI Cards -->
+            <div class="kpi-row mt-lg">
+              <div class="kpi-card">
+                <div class="kpi-meta">
+                  <span class="kpi-label">Lamaran Aktif</span>
+                  <div id="kpiActiveCount" class="kpi-value">0</div>
+                  <span id="kpiActiveSub" class="status-chip chip-active">0 tersimpan</span>
+                </div>
+                <div class="kpi-icon kpi-blue"><svg class="ico"><use href="#ic-send"/></svg></div>
+              </div>
+              <div class="kpi-card">
+                <div class="kpi-meta">
+                  <span class="kpi-label">Response Rate</span>
+                  <div id="kpiResponseRate" class="kpi-value">0%</div>
+                  <span id="kpiResponseSub" class="status-chip chip-active">direspons / terkirim</span>
+                </div>
+                <div class="kpi-icon kpi-pink"><svg class="ico"><use href="#ic-mail"/></svg></div>
+              </div>
+              <div class="kpi-card">
+                <div class="kpi-meta">
+                  <span class="kpi-label">Rasio Interview</span>
+                  <div id="kpiInterviewRate" class="kpi-value">0%</div>
+                  <span id="kpiInterviewSub" class="status-chip chip-waiting">0 jadwal aktif</span>
+                </div>
+                <div class="kpi-icon kpi-lavender"><svg class="ico"><use href="#ic-users"/></svg></div>
+              </div>
+            </div>
+
+            <!-- Mini Charts (Funnel + Tren Mingguan) -->
+            <div class="charts-two-col mt-md">
+              <div class="surface-card">
+                <div class="card-head-row">
+                  <h3 class="card-title">Funnel Status Lamaran</h3>
+                  <span class="caption-muted">Ringkasan pipeline</span>
+                </div>
+                <div id="dashFunnelChart" class="funnel-bars"></div>
+              </div>
+              <div class="surface-card">
+                <div class="card-head-row">
+                  <h3 class="card-title">Tren Aktivitas Mingguan</h3>
+                  <span id="dashWeeklyBadge" class="status-chip chip-lavender">0 aktivitas</span>
+                </div>
+                <div id="dashWeeklyChart" class="weekly-chart"></div>
+              </div>
+            </div>
+
+            <!-- AI Career Insight Panel -->
+            <div class="insight-banner mt-md" id="dashInsightPanel">
+              <div class="insight-icon"><svg class="ico"><use href="#ic-sparkles"/></svg></div>
+              <div>
+                <div class="insight-title">Insight Karier Otomatis</div>
+                <p id="dashInsightText" class="insight-text">Menganalisis progres lamaran Anda...</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Panel Kanan (30%) -->
+          <aside class="dash-right" aria-label="Ringkasan profil dan preferensi">
+            <div class="profile-mini-head">
+              <div id="rightAvatar" class="avatar-circle">NL</div>
+              <div class="min-w-0">
+                <div id="rightHandle" class="handle-text">Profil Saya</div>
+                <div id="rightStatus" class="avail-text"><span class="avail-dot"></span>Available</div>
+              </div>
+            </div>
+
+            <div class="panel-section">
+              <div class="card-head-row">
+                <h2 class="section-title">Profil Saya</h2>
+                <button type="button" class="icon-btn" onclick="navigateTo('profil')" aria-label="Kelola profil lengkap">
+                  <svg class="ico ico-sm"><use href="#ic-more"/></svg>
+                </button>
+              </div>
+
+              <div class="seg-toggle" role="tablist">
+                <button type="button" class="seg-btn active" data-rp-tab="kerja" onclick="setRightProfileTab('kerja')">
+                  Pengalaman <span id="rpExpBadge" class="seg-count">0</span>
+                </button>
+                <button type="button" class="seg-btn" data-rp-tab="proyek" onclick="setRightProfileTab('proyek')">
+                  Portofolio
+                </button>
+              </div>
+
+              <div id="rightProfileList" class="mini-exp-list"></div>
+
+              <div class="text-right mt-sm">
+                <button type="button" class="btn-soft-pill" onclick="navigateTo('profil')">
+                  Lihat semua <svg class="ico ico-xs"><use href="#ic-chevron-right"/></svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="panel-section">
+              <div class="card-head-row">
+                <h2 class="section-title">Preferensi Anda</h2>
+                <button type="button" class="icon-btn" onclick="navigateTo('gaji')" aria-label="Buka kalkulator gaji">
+                  <svg class="ico ico-sm"><use href="#ic-sliders"/></svg>
+                </button>
+              </div>
+
+              <div class="pref-label">Estimasi Gaji Bulanan</div>
+              <div class="dual-slider-wrap">
+                <div class="dual-slider-track"></div>
+                <div id="salarySliderFill" class="dual-slider-fill"></div>
+                <input id="salaryMinRange" type="range" min="3000000" max="60000000" step="500000" value="15000000" aria-label="Batas bawah gaji bulanan" oninput="onSalarySliderChange('min')">
+                <input id="salaryTargetRange" type="range" min="3000000" max="60000000" step="500000" value="28000000" aria-label="Target gaji bulanan" oninput="onSalarySliderChange('target')">
+              </div>
+              <div class="slider-values">
+                <span id="salaryMinText">Rp 15 Jt</span>
+                <span id="salaryTargetText">Rp 28 Jt</span>
+              </div>
+
+              <div class="pref-label mt-md">Tipe Pekerjaan</div>
+              <div class="check-row" id="workTypeChecks">
+                <label class="custom-check"><input type="checkbox" value="Full-time" onchange="onWorkTypeChange()"><span>Full-time</span></label>
+                <label class="custom-check"><input type="checkbox" value="Part-time" onchange="onWorkTypeChange()"><span>Part-time</span></label>
+                <label class="custom-check"><input type="checkbox" value="Kontrak" onchange="onWorkTypeChange()"><span>Kontrak</span></label>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- ================= 2. CARI & KURASI LOWONGAN (MASTER-DETAIL) ================= -->
+      <section id="sec-cari" class="spa-section" aria-label="Cari Lowongan">
+        <!-- Header Bar -->
+        <div class="cari-top-row">
+          <div class="hero-title-wrap">
+            <div class="deco-circle deco-blue" aria-hidden="true"></div>
+            <h1 class="page-title">Cari Lowongan</h1>
+          </div>
+          <button type="button" class="btn-soft-primary" onclick="openJobModal()">
+            <svg class="ico ico-xs"><use href="#ic-plus"/></svg> Simpan ke Tracker
+          </button>
+        </div>
+
+        <!-- Unified 3-Column Search Bar -->
+        <form class="cari-search-bar" onsubmit="handleSearchAndCurate(event)">
+          <div class="cari-bar-field cari-bar-kw">
+            <svg class="ico ico-sm ico-muted"><use href="#ic-search"/></svg>
+            <input id="searchKeyword" type="text" required placeholder="Posisi atau kata kunci (contoh: HSE, Mutu, Engineer, Admin)" value="" oninput="onSearchKeywordChange()">
+          </div>
+
+          <div class="cari-bar-field cari-bar-loc" onclick="document.getElementById('searchLocationAdd').focus()">
+            <div id="selectedLocationsWrap" class="cari-inline-chips"></div>
+            <input id="searchLocationAdd" type="text" placeholder="Tambah lokasi..." onkeydown="if(event.key==='Enter'){event.preventDefault();addCustomLocation();}" aria-label="Tambah lokasi pencarian">
+          </div>
+
+          <div class="cari-bar-field cari-bar-time">
+            <svg class="ico ico-sm ico-muted"><use href="#ic-clock"/></svg>
+            <select id="searchTimeFilter" onchange="renderPortalLinks()" aria-label="Filter waktu terbit">
+              <option value="all">Semua waktu</option>
+              <option value="24h">24 jam terakhir</option>
+              <option value="7d" selected>7 hari terakhir</option>
+              <option value="30d">30 hari terakhir</option>
+            </select>
+          </div>
+
+          <button type="submit" id="btnSearchCurate" class="btn-primary cari-bar-btn">
+            <svg class="ico ico-xs"><use href="#ic-search"/></svg> Cari
+          </button>
+        </form>
+
+        <!-- Quick Filter Pill Chips Row -->
+        <div class="cari-chips-row">
+          <div id="cariQuickChips" class="cari-quick-chips"></div>
+          <div class="btn-group">
+            <button type="button" class="btn-secondary btn-xs" onclick="saveCurrentSearchAsPreset()" title="Simpan filter ini sebagai preset">
+              <svg class="ico ico-xs"><use href="#ic-bookmark"/></svg> Simpan Preset
+            </button>
+            <button type="button" id="btnToggleAdvSearch" class="btn-secondary btn-xs" onclick="toggleAdvSearchDrawer()">
+              <svg class="ico ico-xs"><use href="#ic-sliders"/></svg> Filter &amp; Riwayat
+              <span id="advFilterCountBadge" class="status-chip chip-lavender hidden" style="padding:0 6px;font-size:10px;">0</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Drawer Filter Lanjutan (Portal, Posisi Spesifik, Level, Industri, Preset, Riwayat, Gmail Alert) -->
+        <div id="advSearchDrawer" class="surface-card cari-adv-drawer hidden">
+          <div class="cari-adv-grid">
+            <div class="stack-form">
+              <!-- Posisi Spesifik -->
+              <div class="field">
+                <label for="searchRoleAdd">Posisi Lowongan Spesifik (opsional)</label>
+                <div class="inline-form">
+                  <div class="input-icon flex-1">
+                    <svg class="ico ico-sm ico-muted"><use href="#ic-briefcase"/></svg>
+                    <input id="searchRoleAdd" type="text" placeholder="Contoh: Quality Assurance, Staff Mutu, Auditor ISO..." onkeydown="if(event.key==='Enter'){event.preventDefault();addCustomRole();}">
+                  </div>
+                  <button type="button" class="btn-secondary btn-sm" onclick="addCustomRole()">
+                    <svg class="ico ico-xs"><use href="#ic-plus"/></svg> Tambah
+                  </button>
+                </div>
+                <div id="selectedRolesWrap" class="chips-wrap mt-xs"></div>
+                <div id="suggestedRolesWrap" class="chips-wrap mt-xs"></div>
+              </div>
+
+              <!-- Level, Tipe Kerja, Industri -->
+              <div class="filter-grid-3">
+                <div class="field">
+                  <label for="searchLevel">Level Pengalaman</label>
+                  <select id="searchLevel" onchange="renderPortalLinks();updateAdvFilterBadge();">
+                    <option value="">Semua level</option>
+                    <option value="Fresh Graduate">Fresh Graduate / Magang</option>
+                    <option value="Staff / Officer">Staff / Officer</option>
+                    <option value="Senior / Specialist">Senior / Specialist</option>
+                    <option value="Supervisor / Lead">Supervisor / Lead</option>
+                    <option value="Manager">Manager</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="searchWorkType">Tipe Pekerjaan</label>
+                  <select id="searchWorkType" onchange="renderPortalLinks();updateAdvFilterBadge();">
+                    <option value="">Semua tipe</option>
+                    <option value="Full-time">Full-time</option>
+                    <option value="Kontrak">Kontrak</option>
+                    <option value="Part-time">Part-time</option>
+                    <option value="Hybrid">Hybrid</option>
+                    <option value="Remote">Remote</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="searchIndustry">Industri / Sektor</label>
+                  <input id="searchIndustry" type="text" list="industrySuggestions" placeholder="Contoh: Rumah Sakit, Manufaktur" oninput="renderPortalLinks();updateAdvFilterBadge();">
+                  <datalist id="industrySuggestions">
+                    <option value="Rumah Sakit / Kesehatan"></option>
+                    <option value="Manufaktur"></option>
+                    <option value="Konstruksi"></option>
+                    <option value="Teknologi / SaaS"></option>
+                    <option value="F&B / FMCG"></option>
+                    <option value="Farmasi / Laboratorium"></option>
+                    <option value="Perbankan / Fintech"></option>
+                    <option value="Logistik / Supply Chain"></option>
+                    <option value="Energi / Tambang"></option>
+                  </datalist>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="searchExclude">Kecualikan Kata (pisahkan koma)</label>
+                <input id="searchExclude" type="text" placeholder="Contoh: Sales, Telemarketing, Magang" oninput="renderPortalLinks();updateAdvFilterBadge();">
+              </div>
+
+              <div class="field">
+                <label>Sumber Portal (bisa pilih "Semua Sumber" atau beberapa portal)</label>
+                <div id="portalSelectChips" class="chips-wrap"></div>
+              </div>
+
+              <div class="field">
+                <label>Lokasi Populer</label>
+                <div id="suggestedLocationsWrap" class="chips-wrap"></div>
+              </div>
+
+              <div class="field">
+                <label>Preset Pencarian Tersimpan</label>
+                <div id="searchPresetsWrap" class="chips-wrap"></div>
+              </div>
+            </div>
+
+            <div class="stack-form">
+              <div>
+                <div class="card-head-row">
+                  <span class="strong-sm inline-ico"><svg class="ico ico-xs text-primary"><use href="#ic-clock"/></svg> Pekerjaan Dicari</span>
+                  <div class="btn-group">
+                    <span id="searchHistoryCount" class="status-chip chip-lavender">0</span>
+                    <button type="button" id="btnClearSearchHistory" class="btn-link text-danger hidden" onclick="clearSearchHistory()">Hapus</button>
+                  </div>
+                </div>
+                <div id="searchHistoryList" class="search-history-list mt-xs"></div>
+              </div>
+
+              <div>
+                <div class="card-head-row">
+                  <span class="strong-sm">Tautan Portal Langsung</span>
+                  <span id="portalActiveCountBadge" class="status-chip chip-lavender">7 Portal Aktif</span>
+                </div>
+                <div id="portalCardsGrid" class="portals-grid mt-xs"></div>
+              </div>
+
+              <div>
+                <div class="card-head-row">
+                  <span class="strong-sm inline-ico"><svg class="ico ico-xs text-primary"><use href="#ic-mail"/></svg> Gmail Job Alert Reader</span>
+                  <button type="button" class="btn-secondary btn-xs" onclick="loadGmailJobAlerts()">
+                    <svg class="ico ico-xs"><use href="#ic-refresh"/></svg> Muat
+                  </button>
+                </div>
+                <input id="gmailLabelInput" type="text" class="mt-xs" placeholder="Nama label Gmail (mis. Job Alert)" value="Job Alert" aria-label="Nama label Gmail">
+                <div id="gmailAlertsList" class="mt-xs"></div>
+              </div>
+
+              <div class="hidden"><div id="savedJobsMiniList"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Banner Aktifkan API (muncul hanya jika belum ada Gemini Key saat mencari) -->
+        <div id="curationApiBanner" class="api-cta-banner hidden mt-sm">
+          <div class="inline-ico-lg min-w-0">
+            <svg class="ico text-primary"><use href="#ic-alert"/></svg>
+            <div class="min-w-0">
+              <div class="strong-sm">Aktifkan Pencarian Lowongan Live (Nama Perusahaan, Gaji &amp; Link Langsung)</div>
+              <div class="caption-muted">Atur kunci API <strong>Google Gemini</strong> di Pengaturan → Penyedia AI agar AI mengambil lowongan nyata via Google Search Grounding.</div>
+            </div>
+          </div>
+          <button type="button" class="btn-primary btn-xs" onclick="navigateTo('pengaturan')">Buka Pengaturan</button>
+        </div>
+
+        <!-- Master-Detail Split Pane -->
+        <div id="cariSplitPane" class="cari-split-pane mt-md">
+          <!-- Kolom Kiri: Daftar Lowongan -->
+          <div class="cari-list-pane">
+            <div class="cari-list-head">
+              <div class="min-w-0">
+                <h2 class="cari-list-title" id="cariListHeading">Lowongan yang sesuai profil Anda</h2>
+                <p class="caption-muted" id="curationNote">Berdasarkan profil dan preferensi karier Anda</p>
+              </div>
+              <span id="curationCountBadge" class="status-chip chip-lavender">0 hasil</span>
+            </div>
+
+            <div id="curationToolbar" class="cari-batch-bar hidden">
+              <label class="custom-check" style="font-size:12px;">
+                <input id="curSelectAll" type="checkbox" onchange="toggleSelectAllCurated(this.checked)">
+                <span>Semua</span>
+              </label>
+              <select id="curFilterPortal" aria-label="Filter portal" onchange="renderCuratedJobs()" class="cari-mini-sel">
+                <option value="ALL">Semua Portal</option>
+              </select>
+              <select id="curFilterRole" aria-label="Filter posisi" onchange="renderCuratedJobs()" class="cari-mini-sel">
+                <option value="ALL">Semua Posisi</option>
+              </select>
+              <button type="button" id="btnSaveSelectedCurated" class="btn-primary btn-xs hidden" disabled onclick="saveSelectedCuratedJobs()">
+                Simpan (<span id="curSelectedCount">0</span>)
+              </button>
+            </div>
+
+            <div id="curatedJobsList" class="cari-list-scroll"></div>
+          </div>
+
+          <!-- Kolom Kanan: Panel Detail Lowongan -->
+          <div class="cari-detail-pane" id="curatedDetailPane">
+            <div class="empty-state" style="padding:48px 20px;">
+              <p class="caption-muted">Pilih salah satu lowongan di daftar kiri untuk melihat kecocokan profil &amp; detail pekerjaan.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 3. TRACKER LAMARAN (KANBAN & TABEL) ================= -->
+      <section id="sec-tracker" class="spa-section" aria-label="Tracker Lamaran">
+        <div class="tracker-header">
+          <div class="tracker-title-row">
+            <h1 class="page-title">Tracker Lamaran</h1>
+            <span id="trackerCountBadge" class="status-chip chip-lavender">0 Lamaran Aktif</span>
+          </div>
+          <div class="tracker-controls">
+            <div class="seg-toggle compact">
+              <button type="button" class="seg-btn active" data-tr-view="kanban" onclick="setTrackerView('kanban')">
+                <svg class="ico ico-xs"><use href="#ic-kanban"/></svg> Kanban
+              </button>
+              <button type="button" class="seg-btn" data-tr-view="table" onclick="setTrackerView('table')">
+                <svg class="ico ico-xs"><use href="#ic-table"/></svg> Tabel
+              </button>
+            </div>
+            <select id="trFilterStatus" aria-label="Filter status" onchange="renderTracker()">
+              <option value="ALL">Semua Status</option>
+              <option value="Wishlist">Wishlist</option>
+              <option value="Applied">Applied</option>
+              <option value="Interview User">Interview User</option>
+              <option value="Offering">Offering</option>
+              <option value="Rejected/Archived">Rejected/Archived</option>
+            </select>
+            <select id="trFilterPortal" aria-label="Filter portal" onchange="renderTracker()">
+              <option value="ALL">Semua Portal</option>
+              <option value="LinkedIn">LinkedIn</option>
+              <option value="JobStreet">JobStreet</option>
+              <option value="Glints">Glints</option>
+              <option value="Indeed">Indeed</option>
+              <option value="Kalibrr">Kalibrr</option>
+              <option value="Dealls">Dealls</option>
+              <option value="Google Jobs">Google Jobs</option>
+            </select>
+            <div class="tr-time-wrap">
+              <svg class="ico ico-xs ico-muted"><use href="#ic-calendar"/></svg>
+              <select id="trFilterTime" aria-label="Filter rentang waktu" onchange="renderTracker()">
+                <option value="all">Semua Waktu</option>
+                <option value="7">7 Hari Terakhir</option>
+                <option value="30">30 Hari Terakhir</option>
+                <option value="90">90 Hari Terakhir</option>
+              </select>
+            </div>
+            <button type="button" class="btn-secondary btn-sm tr-btn-excel" onclick="exportTrackerCsv('excel')">
+              <svg class="ico ico-xs"><use href="#ic-download"/></svg> Excel
+            </button>
+            <button type="button" class="btn-secondary btn-sm tr-btn-pdf" onclick="printSectionAsPdf('Tracker Lamaran')">
+              <svg class="ico ico-xs"><use href="#ic-file"/></svg> PDF
+            </button>
+            <button type="button" class="btn-primary btn-sm" onclick="openJobModal()">
+              <svg class="ico ico-xs"><use href="#ic-plus"/></svg> Tambah
+            </button>
+          </div>
+        </div>
+
+        <div id="trackerKanbanWrap" class="kanban-board"></div>
+        <div id="trackerTableWrap" class="surface-card hidden"></div>
+      </section>
+
+      <!-- ================= 4. PROFIL & BIODATA ================= -->
+      <section id="sec-profil" class="spa-section" aria-label="Profil dan Biodata">
+        <div class="page-head-row">
+          <div>
+            <div class="hero-title-wrap">
+              <div class="deco-circle deco-yellow" aria-hidden="true"></div>
+              <h1 class="page-title">Profil &amp; Biodata</h1>
+            </div>
+            <p class="page-subtitle">Kelola identitas profesional, riwayat karier, dan ringkasan CV Anda dalam satu tempat.</p>
+          </div>
+          <div class="btn-group">
+            <button type="button" class="btn-secondary" onclick="openImportModal()">
+              <svg class="ico ico-sm"><use href="#ic-upload"/></svg> Impor JSON/CSV
+            </button>
+            <button type="button" class="btn-primary" onclick="exportBiodataJsonOrCsv('csv')">
+              <svg class="ico ico-sm"><use href="#ic-download"/></svg> Ekspor Biodata
+            </button>
+          </div>
+        </div>
+
+        <div class="pill-tabs" role="tablist">
+          <button type="button" class="p-tab active" data-prof-tab="identitas" onclick="setProfileTab('identitas')">Identitas</button>
+          <button type="button" class="p-tab" data-prof-tab="pengalaman" onclick="setProfileTab('pengalaman')">Pengalaman</button>
+          <button type="button" class="p-tab" data-prof-tab="proyek" onclick="setProfileTab('proyek')">Proyek</button>
+          <button type="button" class="p-tab" data-prof-tab="pendidikan" onclick="setProfileTab('pendidikan')">Pendidikan</button>
+          <button type="button" class="p-tab" data-prof-tab="skill" onclick="setProfileTab('skill')">Skill &amp; Bahasa</button>
+          <button type="button" class="p-tab" data-prof-tab="referensi" onclick="setProfileTab('referensi')">Referensi</button>
+        </div>
+
+        <div id="profileTabContent" class="mt-md"></div>
+      </section>
+
+      <!-- ================= 5. AI TAILORING & TRANSLATE (MINIMALIST) ================= -->
+      <section id="sec-tailoring" class="spa-section" aria-label="AI Tailoring dan Translate">
+        <div class="tl-head-row">
+          <div>
+            <div class="hero-title-wrap">
+              <div class="deco-circle deco-blue" aria-hidden="true"></div>
+              <h1 class="page-title">AI Tailoring</h1>
+            </div>
+            <p class="page-subtitle">Sesuaikan CV, buat jobdesk (ID / EN), dan terjemahkan teks dalam satu ruang kerja.</p>
+          </div>
+          <div class="active-cv-pill">
+            <div class="kpi-icon kpi-lavender"><svg class="ico ico-sm"><use href="#ic-file"/></svg></div>
+            <div>
+              <div class="caption-muted">CV Aktif</div>
+              <div id="tailorActiveCvName" class="strong-sm">CV Master Profil</div>
+            </div>
+            <button type="button" class="btn-link" onclick="navigateTo('dokumen')">Ganti</button>
+          </div>
+        </div>
+
+        <div class="surface-card tl-control-card">
+          <div class="tl-toolbar-row">
+            <div class="seg-toggle compact tl-mode-tabs">
+              <button type="button" class="seg-btn active" data-tl-src="tracker" onclick="setTailorSource('tracker')">Analisis Lowongan</button>
+              <button type="button" class="seg-btn" data-tl-src="paste" onclick="setTailorSource('paste')">Tempel JD</button>
+              <button type="button" class="seg-btn" data-tl-src="role" onclick="setTailorSource('role')">Buat Jobdesk</button>
+              <button type="button" class="seg-btn" data-tl-src="translate" onclick="setTailorSource('translate')">
+                <svg class="ico ico-xs"><use href="#ic-languages"/></svg> Translate
+              </button>
+            </div>
+
+            <div id="tailorLangBar" class="tl-lang-switch" role="group" aria-label="Bahasa output AI">
+              <span class="caption-muted" style="font-weight:600;">Bahasa:</span>
+              <button type="button" class="tl-lang-btn active" data-tl-lang="ID" onclick="setTailorLang('ID')">ID</button>
+              <button type="button" class="tl-lang-btn" data-tl-lang="EN" onclick="setTailorLang('EN')">EN</button>
+              <select id="tailorLangSelect" class="hidden" aria-hidden="true">
+                <option value="ID" selected>ID</option>
+                <option value="EN">EN</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Mode 1: Analisis dari Tracker -->
+          <div id="tailorTrackerRow" class="tailor-input-row mt-md">
+            <div class="field flex-1">
+              <label for="tailorJobSelect">Lowongan di Tracker</label>
+              <select id="tailorJobSelect" onchange="onTailorJobSelect()"></select>
+            </div>
+            <button type="button" class="btn-primary" id="btnRunTailor" onclick="runAiTailoring()">
+              <svg class="ico ico-sm"><use href="#ic-sparkles"/></svg> Analisis &amp; Sesuaikan
+            </button>
+          </div>
+
+          <!-- Mode 2: Tempel Teks JD -->
+          <div id="tailorPasteRow" class="hidden mt-md">
+            <div class="field">
+              <label for="tailorJdInput">Deskripsi Pekerjaan (JD)</label>
+              <textarea id="tailorJdInput" rows="4" placeholder="Tempel teks lowongan pekerjaan di sini..."></textarea>
+            </div>
+            <div class="mt-sm card-head-row">
+              <span class="fact-guard"><svg class="ico ico-xs text-teal"><use href="#ic-shield"/></svg> Berbasis fakta profil, tanpa mengarang pengalaman</span>
+              <button type="button" class="btn-primary" onclick="runAiTailoring()">
+                <svg class="ico ico-sm"><use href="#ic-sparkles"/></svg> Analisis &amp; Sesuaikan
+              </button>
+            </div>
+          </div>
+
+          <!-- Mode 3: Buat Jobdesk (Tanpa JD + ID/EN + Checklist) -->
+          <div id="tailorRoleRow" class="hidden mt-md stack-form">
+            <div class="grid-2">
+              <div class="field">
+                <label for="tailorExpPick">Dari Pengalaman Profil (opsional)</label>
+                <select id="tailorExpPick" onchange="onTailorExpPick()">
+                  <option value="">-- Ketik posisi manual --</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="tailorRoleInput">Nama Posisi / Jabatan *</label>
+                <input id="tailorRoleInput" type="text" placeholder="Contoh: Sr. Mutu & K3 Specialist">
+              </div>
+            </div>
+            <div class="tl-role-foot">
+              <div class="field flex-1">
+                <label for="tailorSectorInput">Industri / Sektor (opsional)</label>
+                <input id="tailorSectorInput" type="text" placeholder="Rumah Sakit, Lab Klinik, Manufaktur">
+              </div>
+              <div class="field" style="min-width:190px;">
+                <label for="tailorStyleSelect">Gaya Bullet</label>
+                <select id="tailorStyleSelect">
+                  <option value="Berbasis Dampak & Angka (STAR)">Dampak &amp; Angka (STAR)</option>
+                  <option value="Standar Operasional & Kepatuhan">Operasional &amp; Kepatuhan</option>
+                  <option value="Ringkas Ramah ATS">Ringkas Ramah ATS</option>
+                </select>
+              </div>
+              <button type="button" class="btn-primary" onclick="runRoleRecommendation()">
+                <svg class="ico ico-sm"><use href="#ic-sparkles"/></svg> Buat Jobdesk
+              </button>
+            </div>
+          </div>
+
+          <!-- Mode 4: Translate ID ↔ EN (terintegrasi) -->
+          <div id="tailorTranslateRow" class="hidden mt-md">
+            <div class="translate-toolbar">
+              <div class="field">
+                <label for="trCategory">Jenis Teks</label>
+                <select id="trCategory">
+                  <option value="Pesan Recruiter">Pesan Recruiter</option>
+                  <option value="Balasan Email/Chat">Balasan Email/Chat</option>
+                  <option value="Ringkasan CV">Ringkasan CV</option>
+                  <option value="Cover Letter">Cover Letter</option>
+                  <option value="Biodata">Biodata</option>
+                  <option value="Jawaban Interview">Jawaban Interview</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="trTone">Nada</label>
+                <select id="trTone">
+                  <option value="formal">Formal</option>
+                  <option value="ramah profesional">Ramah Profesional</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="trJobLink">Tautkan Lamaran</label>
+                <select id="trJobLink"></select>
+              </div>
+              <div class="lang-swap-box">
+                <span id="trSrcBadge" class="status-chip chip-lavender">ID</span>
+                <button type="button" class="circle-btn" onclick="swapTranslateLang()" aria-label="Tukar arah bahasa">
+                  <svg class="ico ico-sm"><use href="#ic-swap"/></svg>
+                </button>
+                <span id="trDstBadge" class="status-chip chip-active">EN</span>
+              </div>
+            </div>
+
+            <div class="translate-panes mt-md">
+              <div class="translate-pane">
+                <div class="card-head-row">
+                  <label for="trSourceText" class="strong-sm">Teks Asli</label>
+                  <button type="button" class="btn-secondary btn-xs" onclick="copyTextValue('trSourceText')">
+                    <svg class="ico ico-xs"><use href="#ic-copy"/></svg> Salin
+                  </button>
+                </div>
+                <textarea id="trSourceText" rows="7" placeholder="Tulis atau tempel teks..."></textarea>
+              </div>
+              <div class="translate-pane pane-accent">
+                <div class="card-head-row">
+                  <label for="trResultText" class="strong-sm">Hasil Terjemahan</label>
+                  <button type="button" class="btn-secondary btn-xs" onclick="copyTextValue('trResultText')">
+                    <svg class="ico ico-xs"><use href="#ic-copy"/></svg> Salin
+                  </button>
+                </div>
+                <textarea id="trResultText" rows="7" placeholder="Hasil terjemahan muncul di sini..."></textarea>
+              </div>
+            </div>
+
+            <div class="filter-actions-row mt-md">
+              <span class="caption-muted">Nama, angka, dan tanggal tetap dipertahankan.</span>
+              <div class="btn-group">
+                <button type="button" class="btn-secondary btn-sm" onclick="saveTranslationHistory()">Simpan Riwayat</button>
+                <button type="button" class="btn-primary btn-sm" id="btnTranslate" onclick="runTranslate()">
+                  <svg class="ico ico-xs"><use href="#ic-languages"/></svg> Terjemahkan
+                </button>
+              </div>
+            </div>
+
+            <div class="mt-lg pt-md" style="border-top:1px solid var(--line);">
+              <h3 class="strong-sm mb-sm">Riwayat Terjemahan</h3>
+              <div id="translationHistoryList"></div>
+            </div>
+          </div>
+        </div>
+
+        <div id="tailorResultWrap" class="mt-md"></div>
+      </section>
+
+      <!-- ================= 7. DOKUMEN CV & COVER LETTER ================= -->
+      <section id="sec-dokumen" class="spa-section" aria-label="Dokumen CV dan Cover Letter">
+        <div class="split-2col split-docs">
+          <div class="split-main">
+            <div class="page-head-row">
+              <div>
+                <div class="hero-title-wrap">
+                  <div class="deco-circle deco-blue" aria-hidden="true"></div>
+                  <h1 class="page-title">Dokumen CV &amp; Cover Letter</h1>
+                </div>
+                <p class="page-subtitle">Kelola versi CV ramah ATS dan surat lamaran kerja Anda dalam satu tempat.</p>
+              </div>
+              <div class="btn-group">
+                <button type="button" class="btn-secondary" id="btnRefreshDocs" onclick="refreshDocuments()" title="Sinkronkan daftar dokumen dan data profil terbaru dari Sheets">
+                  <svg class="ico ico-sm"><use href="#ic-refresh"/></svg> Refresh
+                </button>
+                <button type="button" class="btn-primary" onclick="openCreateDocModal()">
+                  <svg class="ico ico-sm"><use href="#ic-plus"/></svg> Buat Dokumen Baru
+                </button>
+              </div>
+            </div>
+
+            <div class="card-head-row mb-md">
+              <div class="seg-toggle compact" id="docFilterTabs">
+                <button type="button" class="seg-btn active" data-doc-tab="ALL" onclick="setDocTab('ALL')">Semua</button>
+                <button type="button" class="seg-btn" data-doc-tab="CV" onclick="setDocTab('CV')">CV</button>
+                <button type="button" class="seg-btn" data-doc-tab="Cover Letter" onclick="setDocTab('Cover Letter')">Cover Letter</button>
+              </div>
+              <div class="search-box compact-search">
+                <svg class="ico ico-sm ico-muted"><use href="#ic-search"/></svg>
+                <input id="docSearchInput" type="search" placeholder="Cari nama berkas..." oninput="renderDocuments()" aria-label="Cari nama dokumen">
+              </div>
+            </div>
+
+            <div class="surface-card table-card">
+              <div class="table-wrap">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>Nama Berkas</th>
+                      <th>Jenis</th>
+                      <th>Bahasa</th>
+                      <th>Versi</th>
+                      <th>Status</th>
+                      <th class="text-right">Aksi / Unduh</th>
+                    </tr>
+                  </thead>
+                  <tbody id="documentsTableBody"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pratinjau Template ATS Kanan -->
+          <aside class="split-side">
+            <div class="surface-card sticky-card">
+              <div class="card-head-row">
+                <div>
+                  <h2 class="section-title">Pratinjau Template ATS</h2>
+                  <p id="atsPreviewFileName" class="caption-muted">Pilih dokumen untuk melihat pratinjau</p>
+                </div>
+              </div>
+              <div id="atsPreviewPaper" class="ats-paper mt-sm"></div>
+              <div class="btn-group mt-md">
+                <button type="button" class="btn-secondary flex-1" onclick="editActiveDocument('direct')">
+                  <svg class="ico ico-xs"><use href="#ic-edit"/></svg> Edit Konten
+                </button>
+                <button type="button" class="btn-secondary flex-1" onclick="editActiveDocument('gdoc')">
+                  <svg class="ico ico-xs"><use href="#ic-external"/></svg> Google Docs
+                </button>
+              </div>
+              <button type="button" class="btn-primary w-full mt-xs" onclick="downloadActiveDocument('pdf')">
+                <svg class="ico ico-xs"><use href="#ic-download"/></svg> Review &amp; Unduh PDF
+              </button>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- ================= 8. GAJI & NEGOSIASI ================= -->
+      <section id="sec-gaji" class="spa-section" aria-label="Kalkulator Gaji">
+        <div class="page-head">
+          <div class="hero-title-wrap">
+            <div class="deco-circle deco-yellow" aria-hidden="true"></div>
+            <h1 class="page-title">Kalkulator Gaji &amp; Negosiasi</h1>
+          </div>
+          <p class="page-subtitle">Hitung Walk-Away Number, simulasi Gross ↔ Nett (PPh 21 TER + BPJS), serta draf skrip negosiasi gaji.</p>
+        </div>
+
+        <div class="kpi-row">
+          <div class="kpi-card">
+            <div class="kpi-meta">
+              <span class="kpi-label">Walk-Away Number (Minimum)</span>
+              <div id="salWalkAwayVal" class="kpi-value">Rp 0</div>
+              <span class="status-chip chip-waiting">Kebutuhan + Tabungan</span>
+            </div>
+            <div class="kpi-icon kpi-yellow"><svg class="ico"><use href="#ic-wallet"/></svg></div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-meta">
+              <span class="kpi-label">Estimasi Gaji Bersih (Nett)</span>
+              <div id="salNettVal" class="kpi-value">Rp 0</div>
+              <span id="salTaxNote" class="status-chip chip-lavender">TER bulanan</span>
+            </div>
+            <div class="kpi-icon kpi-blue"><svg class="ico"><use href="#ic-check-circle"/></svg></div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-meta">
+              <span class="kpi-label">Selisih vs Walk-Away</span>
+              <div id="salDiffVal" class="kpi-value">Rp 0</div>
+              <span id="salDiffBadge" class="status-chip chip-active">Aman</span>
+            </div>
+            <div class="kpi-icon kpi-pink"><svg class="ico"><use href="#ic-bar-chart"/></svg></div>
+          </div>
+        </div>
+
+        <div class="charts-two-col mt-lg">
+          <div class="surface-card">
+            <div class="card-head-row">
+              <h2 class="section-title">Kebutuhan Bulanan</h2>
+              <button type="button" class="btn-secondary btn-xs" onclick="openSalaryItemModal()">
+                <svg class="ico ico-xs"><use href="#ic-plus"/></svg> Tambah Pos
+              </button>
+            </div>
+            <div id="salaryNeedsList" class="mt-sm"></div>
+          </div>
+
+          <div class="surface-card">
+            <h2 class="section-title">Simulasi Gross ↔ Nett</h2>
+            <p class="caption-muted">Tarif dibaca dari Pengaturan. PPh 21 TER berlaku untuk potongan bulanan; hitungan tahunan dapat berbeda.</p>
+            <div class="grid-2 mt-md">
+              <div class="field">
+                <label for="simGrossInput">Gaji Kotor / Gross (Rp)</label>
+                <input id="simGrossInput" type="number" min="0" step="100000" value="22000000" oninput="calculateSalarySim()">
+              </div>
+              <div class="field">
+                <label for="simPtkpSelect">Kategori PTKP</label>
+                <select id="simPtkpSelect" onchange="calculateSalarySim()">
+                  <option value="TK/0">TK/0 (Kategori A)</option>
+                  <option value="TK/1">TK/1 (Kategori A)</option>
+                  <option value="K/0">K/0 (Kategori A)</option>
+                  <option value="K/1">K/1 (Kategori B)</option>
+                  <option value="K/2">K/2 (Kategori B)</option>
+                  <option value="K/3">K/3 (Kategori C)</option>
+                </select>
+              </div>
+            </div>
+            <div id="salaryBreakdownBox" class="breakdown-list mt-md"></div>
+          </div>
+        </div>
+
+        <!-- Benchmark AI & Skrip Negosiasi -->
+        <div class="surface-card mt-lg">
+          <div class="card-head-row">
+            <div>
+              <h2 class="section-title inline-ico"><svg class="ico ico-sm text-primary"><use href="#ic-sparkles"/></svg> Benchmark Gaji &amp; Skrip Negosiasi</h2>
+              <p class="caption-muted">Estimasi berbasis AI — wajib diverifikasi ke sumber pasar resmi</p>
+            </div>
+            <span class="status-chip chip-waiting">Estimasi, bukan data pasar terverifikasi</span>
+          </div>
+          <div class="filter-grid-3 mt-md">
+            <div class="field"><label for="bmRole">Posisi</label><input id="bmRole" type="text" placeholder="Contoh: Supervisor Mutu / Manager Ops"></div>
+            <div class="field"><label for="bmLocation">Lokasi</label><input id="bmLocation" type="text" value="Jakarta"></div>
+            <div class="field"><label for="bmYears">Pengalaman (Tahun)</label><input id="bmYears" type="number" min="0" value="6"></div>
+          </div>
+          <div class="mt-sm text-right">
+            <button type="button" class="btn-primary" onclick="runSalaryBenchmark()">
+              <svg class="ico ico-sm"><use href="#ic-sparkles"/></svg> Hitung Estimasi AI
+            </button>
+          </div>
+          <div id="benchmarkResultBox" class="mt-md"></div>
+        </div>
+      </section>
+
+      <!-- ================= 9. INTERVIEW BANK (Q&A & SWOT) ================= -->
+      <section id="sec-interview" class="spa-section" aria-label="Bank Interview">
+        <div class="page-head-row">
+          <div>
+            <div class="hero-title-wrap">
+              <div class="deco-circle deco-lavender" aria-hidden="true"></div>
+              <h1 class="page-title">Bank Interview &amp; SWOT</h1>
+            </div>
+            <p class="page-subtitle">Latihan jawaban Q&amp;A terstruktur dan analisis SWOT dalam Bahasa Indonesia maupun Inggris.</p>
+          </div>
+          <button type="button" class="btn-primary" onclick="openInterviewModal()">
+            <svg class="ico ico-sm"><use href="#ic-plus"/></svg> Tambah Kartu
+          </button>
+        </div>
+
+        <div class="card-head-row mb-md">
+          <div class="seg-toggle compact">
+            <button type="button" class="seg-btn active" data-int-cat="ALL" onclick="setInterviewFilter('ALL')">Semua</button>
+            <button type="button" class="seg-btn" data-int-cat="QnA" onclick="setInterviewFilter('QnA')">Q&amp;A</button>
+            <button type="button" class="seg-btn" data-int-cat="SWOT" onclick="setInterviewFilter('SWOT')">SWOT</button>
+          </div>
+          <div class="btn-group">
+            <div class="seg-toggle compact">
+              <button type="button" class="seg-btn active" data-int-lang="ID" onclick="setInterviewLang('ID')">ID</button>
+              <button type="button" class="seg-btn" data-int-lang="EN" onclick="setInterviewLang('EN')">EN</button>
+            </div>
+            <div class="search-box compact-search">
+              <svg class="ico ico-sm ico-muted"><use href="#ic-search"/></svg>
+              <input id="interviewSearch" type="search" placeholder="Cari pertanyaan / tag..." oninput="renderInterviewBank()" aria-label="Cari bank interview">
+            </div>
+          </div>
+        </div>
+
+        <div id="interviewCardsList" class="cards-grid-2"></div>
+      </section>
+
+      <!-- ================= 10. LAPORAN & ANALITIK ================= -->
+      <section id="sec-laporan" class="spa-section" aria-label="Laporan Lamaran">
+        <div class="page-head-row">
+          <div>
+            <div class="hero-title-wrap">
+              <div class="deco-circle deco-blue" aria-hidden="true"></div>
+              <h1 class="page-title">Laporan &amp; Analitik</h1>
+            </div>
+            <p class="page-subtitle">Pantau funnel status, tren mingguan, performa portal, dan ekspor data sesuai filter aktif.</p>
+          </div>
+          <div class="btn-group">
+            <button type="button" class="btn-secondary" onclick="exportReportFiltered('excel')">
+              <svg class="ico ico-sm"><use href="#ic-download"/></svg> Unduh Excel (CSV)
+            </button>
+            <button type="button" class="btn-primary" onclick="printSectionAsPdf('Laporan Lamaran MyCareer')">
+              <svg class="ico ico-sm"><use href="#ic-file"/></svg> Unduh PDF
+            </button>
+          </div>
+        </div>
+
+        <div class="surface-card mb-md">
+          <div class="filter-grid-3">
+            <div class="field">
+              <label for="repSearch">Cari Perusahaan / Posisi</label>
+              <input id="repSearch" type="search" placeholder="Ketik kata kunci..." oninput="renderReport()">
+            </div>
+            <div class="field">
+              <label for="repStatus">Status</label>
+              <select id="repStatus" onchange="renderReport()">
+                <option value="ALL">Semua Status</option>
+                <option value="Wishlist">Wishlist</option>
+                <option value="Applied">Applied</option>
+                <option value="Screening HR">Screening HR</option>
+                <option value="Interview User">Interview User</option>
+                <option value="Offering">Offering</option>
+                <option value="Rejected/Archived">Rejected/Archived</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="repPortal">Portal</label>
+              <select id="repPortal" onchange="renderReport()">
+                <option value="ALL">Semua Portal</option>
+                <option value="LinkedIn">LinkedIn</option>
+                <option value="JobStreet">JobStreet</option>
+                <option value="Glints">Glints</option>
+                <option value="Indeed">Indeed</option>
+                <option value="Kalibrr">Kalibrr</option>
+                <option value="Dealls">Dealls</option>
+                <option value="Google Jobs">Google Jobs</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div class="charts-two-col">
+          <div class="surface-card">
+            <h3 class="card-title">Funnel Status Lamaran</h3>
+            <div id="repFunnelChart" class="funnel-bars mt-md"></div>
+          </div>
+          <div class="surface-card">
+            <h3 class="card-title">Performa per Portal</h3>
+            <div id="repPortalChart" class="funnel-bars mt-md"></div>
+          </div>
+        </div>
+
+        <div class="surface-card table-card mt-lg">
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th onclick="sortReport('company')" class="sortable">Perusahaan</th>
+                  <th onclick="sortReport('position')" class="sortable">Posisi</th>
+                  <th onclick="sortReport('sourcePortal')" class="sortable">Portal</th>
+                  <th onclick="sortReport('status')" class="sortable">Status</th>
+                  <th onclick="sortReport('matchScore')" class="sortable">Skor</th>
+                  <th onclick="sortReport('appliedAt')" class="sortable">Tanggal Lamar</th>
+                </tr>
+              </thead>
+              <tbody id="reportTableBody"></tbody>
+            </table>
+          </div>
+          <div id="reportPagination" class="pagination-bar"></div>
+        </div>
+      </section>
+
+      <!-- ================= 11. PENGATURAN ================= -->
+      <section id="sec-pengaturan" class="spa-section" aria-label="Pengaturan">
+        <div class="page-head-row">
+          <div>
+            <div class="hero-title-wrap">
+              <div class="deco-circle deco-pink" aria-hidden="true"></div>
+              <h1 class="page-title">Pengaturan</h1>
+            </div>
+            <p class="page-subtitle">Kelola keamanan PIN, koneksi Gemini API, folder Google Drive, tarif pajak, dan pencadangan data.</p>
+          </div>
+          <span class="status-chip chip-active"><span class="avail-dot"></span>Semua sistem normal</span>
+        </div>
+
+        <!-- Penyedia AI Multi-Penyedia & Failover (skill: setup-ai-api) -->
+        <div class="surface-card mb-md">
+          <div class="card-head-row mb-md">
+            <div class="inline-ico-lg">
+              <div class="kpi-icon kpi-blue"><svg class="ico ico-sm"><use href="#ic-sparkles"/></svg></div>
+              <div>
+                <h2 class="card-title">Penyedia AI (Multi-Penyedia &amp; Failover)</h2>
+                <p class="caption-muted">Kelola Gemini, Groq, OpenRouter, Mistral, atau endpoint OpenAI-compatible lainnya dengan pemilihan model dropdown &amp; failover otomatis.</p>
+              </div>
+            </div>
+          </div>
+          <div id="panelAi"></div>
+        </div>
+
+        <!-- Pencarian Lowongan Live Cadangan (Non-Gemini Failover) -->
+        <div class="surface-card mb-md">
+          <div class="card-head-row mb-sm">
+            <div class="inline-ico-lg">
+              <div class="kpi-icon kpi-lavender"><svg class="ico ico-sm"><use href="#ic-search"/></svg></div>
+              <div>
+                <h2 class="card-title">Pencarian Web Live Cadangan (Opsional)</h2>
+                <p class="caption-muted">Urutan otomatis tab Cari Lowongan: <strong>Gemini Google Search</strong> → <strong>Serper.dev + AI</strong> → <strong>Tavily + AI</strong> → <strong>OpenRouter Web</strong> → Tautan Portal.</p>
+              </div>
+            </div>
+          </div>
+          <div class="charts-two-col">
+            <div class="field">
+              <label for="serperKeyInput">Serper.dev API Key <span id="serperKeyStatus" class="status-chip chip-draft" style="margin-left:6px;">Belum diatur</span></label>
+              <div class="inline-form">
+                <input id="serperKeyInput" type="password" placeholder="Tempel API key dari serper.dev..." autocomplete="off">
+                <button type="button" class="btn-primary btn-sm" onclick="saveSearchKey('serper')">Simpan</button>
+                <button type="button" class="btn-secondary btn-sm" onclick="saveSearchKey('serper', true)">Hapus</button>
+              </div>
+              <span class="caption-muted">Gratis 2.500 pencarian awal di <a href="https://serper.dev" target="_blank" rel="noopener noreferrer" class="btn-link">serper.dev</a></span>
+            </div>
+            <div class="field">
+              <label for="tavilyKeyInput">Tavily API Key <span id="tavilyKeyStatus" class="status-chip chip-draft" style="margin-left:6px;">Belum diatur</span></label>
+              <div class="inline-form">
+                <input id="tavilyKeyInput" type="password" placeholder="Tempel API key dari tavily.com..." autocomplete="off">
+                <button type="button" class="btn-primary btn-sm" onclick="saveSearchKey('tavily')">Simpan</button>
+                <button type="button" class="btn-secondary btn-sm" onclick="saveSearchKey('tavily', true)">Hapus</button>
+              </div>
+              <span class="caption-muted">Kuota gratis bulanan di <a href="https://tavily.com" target="_blank" rel="noopener noreferrer" class="btn-link">tavily.com</a></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="charts-two-col">
+          <!-- Keamanan & PIN -->
+          <div class="surface-card">
+            <div class="card-head-row">
+              <div class="inline-ico-lg">
+                <div class="kpi-icon kpi-lavender"><svg class="ico ico-sm"><use href="#ic-lock"/></svg></div>
+                <div>
+                  <h2 class="card-title">Keamanan &amp; PIN</h2>
+                  <p class="caption-muted">Ubah PIN 6 digit untuk akses workspace</p>
+                </div>
+              </div>
+              <span class="status-chip chip-lavender">6 Digit</span>
+            </div>
+            <form class="stack-form mt-md" onsubmit="handleChangePin(event)">
+              <div class="field">
+                <label for="oldPinInput">PIN Lama</label>
+                <input id="oldPinInput" type="password" inputmode="numeric" maxlength="6" pattern="\d{6}" required placeholder="••••••">
+              </div>
+              <div class="grid-2">
+                <div class="field">
+                  <label for="newPinInput">PIN Baru</label>
+                  <input id="newPinInput" type="password" inputmode="numeric" maxlength="6" pattern="\d{6}" required placeholder="6 digit">
+                </div>
+                <div class="field">
+                  <label for="confirmPinInput">Konfirmasi PIN</label>
+                  <input id="confirmPinInput" type="password" inputmode="numeric" maxlength="6" pattern="\d{6}" required placeholder="6 digit">
+                </div>
+              </div>
+              <button type="submit" class="btn-primary w-full">
+                <svg class="ico ico-sm"><use href="#ic-refresh"/></svg> Simpan PIN Baru
+              </button>
+            </form>
+          </div>
+
+          <!-- Folder Google Drive -->
+          <div class="surface-card">
+            <div class="inline-ico-lg mb-md">
+              <div class="kpi-icon kpi-lavender"><svg class="ico ico-sm"><use href="#ic-folder"/></svg></div>
+              <div>
+                <h2 class="card-title">Folder Google Drive</h2>
+                <p class="caption-muted">Direktori penyimpanan dokumen &amp; arsip</p>
+              </div>
+            </div>
+            <div id="driveFoldersList" class="stack-list"></div>
+          </div>
+        </div>
+
+        <div class="charts-two-col mt-lg">
+          <!-- Tarif Pajak & BPJS -->
+          <div class="surface-card">
+            <div class="inline-ico-lg mb-md">
+              <div class="kpi-icon kpi-yellow"><svg class="ico ico-sm"><use href="#ic-wallet"/></svg></div>
+              <div>
+                <h2 class="card-title">Tarif Pajak &amp; BPJS</h2>
+                <p class="caption-muted">Parameter kalkulator gaji bersih (verifikasi ke sumber resmi)</p>
+              </div>
+            </div>
+            <div class="grid-2">
+              <div class="field"><label for="cfgBpjsKesCap">Batas Upah BPJS Kes (Rp)</label><input id="cfgBpjsKesCap" type="number" min="0" value="12000000"></div>
+              <div class="field"><label for="cfgBpjsJpCap">Batas Upah BPJS JP (Rp)</label><input id="cfgBpjsJpCap" type="number" min="0" value="10042300"></div>
+              <div class="field"><label for="cfgBpjsKesRate">BPJS Kesehatan (%)</label><input id="cfgBpjsKesRate" type="number" step="0.1" min="0" value="1"></div>
+              <div class="field"><label for="cfgJhtRate">BPJS JHT (%)</label><input id="cfgJhtRate" type="number" step="0.1" min="0" value="2"></div>
+              <div class="field"><label for="cfgJpRate">BPJS JP (%)</label><input id="cfgJpRate" type="number" step="0.1" min="0" value="1"></div>
+              <div class="field"><label for="cfgTerOverride">Override TER % (opsional)</label><input id="cfgTerOverride" type="number" step="0.1" min="0" placeholder="Otomatis"></div>
+            </div>
+            <div class="text-right mt-md">
+              <button type="button" class="btn-primary" onclick="saveTaxConfig()">Simpan Tarif</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Backup, Trigger & Migrasi Spreadsheet Lama -->
+        <div class="surface-card mt-lg">
+          <div class="backup-banner">
+            <div class="inline-ico-lg">
+              <div class="kpi-icon kpi-blue"><svg class="ico"><use href="#ic-cloud"/></svg></div>
+              <div>
+                <h2 class="card-title">Backup, Trigger &amp; Migrasi Database</h2>
+                <p class="caption-muted">Cadangkan seluruh data ke Google Drive atau sinkronkan dari spreadsheet lama (dry-run &amp; delta-sync aman).</p>
+                <div class="backup-meta mt-xs">
+                  <span id="lastBackupText">Backup terakhir: Belum pernah</span>
+                  <label class="custom-check inline-check">
+                    <input id="dailyTriggerCheck" type="checkbox" onchange="toggleTriggerSetting()">
+                    <span>Jadwal Trigger Harian (08:00 WIB)</span>
+                  </label>
+                  <label class="custom-check inline-check">
+                    <input id="showProgressPopupCheck" type="checkbox" onchange="toggleProgressPopupSetting(this.checked)">
+                    <span>Pop-up perkembangan lamaran saat masuk</span>
+                  </label>
+                </div>
+              </div>
+            </div>
+            <div class="btn-group">
+              <button type="button" class="btn-secondary" onclick="openMigrationModal()">
+                <svg class="ico ico-sm"><use href="#ic-database"/></svg> Migrasi / Sinkron
+              </button>
+              <button type="button" class="btn-primary" onclick="runBackupNow()">
+                <svg class="ico ico-sm"><use href="#ic-cloud"/></svg> Backup ke Drive
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Bottom Navigation (Mobile <768px) -->
+    <nav class="mobile-bottom-nav" aria-label="Navigasi bawah mobile">
+      <a href="javascript:void(0)" class="mnav-item active" data-mnav="dashboard" onclick="navigateTo('dashboard')">
+        <svg class="ico"><use href="#ic-grid"/></svg><span>Dashboard</span>
+      </a>
+      <a href="javascript:void(0)" class="mnav-item" data-mnav="cari" onclick="navigateTo('cari')">
+        <svg class="ico"><use href="#ic-search"/></svg><span>Cari</span>
+      </a>
+      <a href="javascript:void(0)" class="mnav-item" data-mnav="tracker" onclick="navigateTo('tracker')">
+        <svg class="ico"><use href="#ic-kanban"/></svg><span>Tracker</span>
+      </a>
+      <a href="javascript:void(0)" class="mnav-item" data-mnav="profil" onclick="navigateTo('profil')">
+        <svg class="ico"><use href="#ic-user"/></svg><span>Profil</span>
+      </a>
+      <a href="javascript:void(0)" class="mnav-item" data-mnav="more" onclick="openMoreDrawer()">
+        <svg class="ico"><use href="#ic-menu"/></svg><span>Lainnya</span>
+      </a>
+    </nav>
+  </div>
+
+  <!-- Drawer "Lainnya" untuk Mobile -->
+  <div id="moreDrawer" class="drawer-backdrop hidden" onclick="closeMoreDrawer(event)">
+    <div class="bottom-sheet" onclick="event.stopPropagation()">
+      <div class="sheet-handle"></div>
+      <div class="sheet-title">Menu Lainnya</div>
+      <div class="sheet-grid">
+        <button type="button" class="sheet-btn" onclick="navigateTo('tailoring'); closeMoreDrawer();"><svg class="ico"><use href="#ic-sparkles"/></svg><span>AI Tailoring</span></button>
+        <button type="button" class="sheet-btn" onclick="navigateTo('dokumen'); closeMoreDrawer();"><svg class="ico"><use href="#ic-file"/></svg><span>Dokumen</span></button>
+        <button type="button" class="sheet-btn" onclick="navigateTo('gaji'); closeMoreDrawer();"><svg class="ico"><use href="#ic-wallet"/></svg><span>Gaji</span></button>
+        <button type="button" class="sheet-btn" onclick="navigateTo('interview'); closeMoreDrawer();"><svg class="ico"><use href="#ic-calendar"/></svg><span>Interview</span></button>
+        <button type="button" class="sheet-btn" onclick="navigateTo('laporan'); closeMoreDrawer();"><svg class="ico"><use href="#ic-bar-chart"/></svg><span>Laporan</span></button>
+        <button type="button" class="sheet-btn" onclick="navigateTo('pengaturan'); closeMoreDrawer();"><svg class="ico"><use href="#ic-settings"/></svg><span>Pengaturan</span></button>
+        <button type="button" class="sheet-btn" onclick="toggleDarkMode(); closeMoreDrawer();"><svg class="ico"><use href="#ic-moon"/></svg><span>Tema</span></button>
+        <button type="button" class="sheet-btn text-danger" onclick="lockAppNow(); closeMoreDrawer();"><svg class="ico"><use href="#ic-lock"/></svg><span>Kunci</span></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slide-over Detail Drawer Tracker -->
+  <div id="jobDetailDrawer" class="drawer-backdrop hidden" onclick="closeJobDetail(event)">
+    <div class="side-drawer" onclick="event.stopPropagation()">
+      <div id="jobDetailContent"></div>
+    </div>
+  </div>
+
+  <!-- Modal Generik Utama -->
+  <div id="genericModal" class="modal-backdrop hidden" onclick="closeModal('genericModal')">
+    <div class="modal-dialog" onclick="event.stopPropagation()">
+      <div class="modal-header">
+        <h3 id="genericModalTitle" class="modal-title">Form</h3>
+        <button type="button" class="icon-btn" onclick="closeModal('genericModal')" aria-label="Tutup modal">
+          <svg class="ico ico-sm"><use href="#ic-x"/></svg>
+        </button>
+      </div>
+      <div id="genericModalBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Modal Preview Dokumen / PDF -->
+  <div id="previewModal" class="modal-backdrop hidden" onclick="closeModal('previewModal')">
+    <div class="modal-dialog modal-xl" onclick="event.stopPropagation()">
+      <div class="modal-header">
+        <h3 id="previewModalTitle" class="modal-title">Pratinjau</h3>
+        <button type="button" class="icon-btn" onclick="closeModal('previewModal')" aria-label="Tutup pratinjau">
+          <svg class="ico ico-sm"><use href="#ic-x"/></svg>
+        </button>
+      </div>
+      <div id="previewModalBody" class="modal-body"></div>
+      <div class="modal-footer preview-modal-foot">
+        <div class="btn-group">
+          <button type="button" id="previewEditDirectBtn" class="btn-secondary hidden" onclick="openEditorFromPreview('direct')">
+            <svg class="ico ico-xs"><use href="#ic-edit"/></svg> Edit Langsung
+          </button>
+          <a id="previewOpenGdocLink" href="#" target="_blank" rel="noopener noreferrer" class="btn-secondary hidden">
+            <svg class="ico ico-xs"><use href="#ic-external"/></svg> Buka Google Docs
+          </a>
+        </div>
+        <div class="btn-group">
+          <button type="button" class="btn-secondary" onclick="closeModal('previewModal')">Tutup</button>
+          <a id="previewDownloadLink" href="#" download class="btn-primary">
+            <svg class="ico ico-sm"><use href="#ic-download"/></svg> Unduh
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Pop-up Perkembangan Lamaran saat Masuk (Optional) -->
+  <div id="modalProgressDigest" class="modal-backdrop hidden" onclick="closeModal('modalProgressDigest')">
+    <div class="modal-dialog modal-sm" style="max-width:500px;" onclick="event.stopPropagation()">
+      <div class="modal-header">
+        <div>
+          <h3 class="modal-title">Perkembangan Lamaran Anda</h3>
+          <p class="caption-muted" id="pdSubtitle">Ringkasan progres terbaru saat masuk workspace</p>
+        </div>
+        <button type="button" class="icon-btn" onclick="closeModal('modalProgressDigest')" aria-label="Tutup ringkasan">
+          <svg class="ico ico-sm"><use href="#ic-x"/></svg>
+        </button>
+      </div>
+      <div class="modal-body" id="progressDigestBody"></div>
+      <div class="modal-footer preview-modal-foot">
+        <label class="custom-check" style="font-size:12px;">
+          <input id="pdDontShowAgain" type="checkbox" onchange="toggleProgressPopupSetting(!this.checked)">
+          <span>Jangan tampilkan otomatis lagi</span>
+        </label>
+        <div class="btn-group">
+          <button type="button" class="btn-secondary btn-sm" onclick="closeModal('modalProgressDigest')">Tutup</button>
+          <button type="button" class="btn-primary btn-sm" onclick="closeModal('modalProgressDigest'); navigateTo('tracker');">Buka Tracker</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Lupa PIN -->
+  <div id="modalForgotPin" class="modal-backdrop hidden" onclick="closeModal('modalForgotPin')">
+    <div class="modal-dialog modal-sm" onclick="event.stopPropagation()">
+      <div class="modal-header">
+        <h3 class="modal-title">Reset PIN Keamanan</h3>
+        <button type="button" class="icon-btn" onclick="closeModal('modalForgotPin')" aria-label="Tutup">
+          <svg class="ico ico-sm"><use href="#ic-x"/></svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <p class="body-text">Demi keamanan, PIN disimpan sebagai hash bersalt di Script Properties dan tidak bisa di-reset dari layar publik.</p>
+        <ol class="step-list mt-sm">
+          <li>Buka editor <strong>Google Apps Script</strong> proyek MyCareer Anda.</li>
+          <li>Pilih fungsi <code>resetPinFromEditor</code> pada dropdown fungsi di toolbar atas.</li>
+          <li>Klik tombol <strong>Run</strong>.</li>
+          <li>Muat ulang halaman web MyCareer untuk membuat PIN 6 digit baru.</li>
+        </ol>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn-primary" onclick="closeModal('modalForgotPin')">Mengerti</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Tips Karier Remote -->
+  <div id="modalTips" class="modal-backdrop hidden" onclick="closeModal('modalTips')">
+    <div class="modal-dialog modal-sm" onclick="event.stopPropagation()">
+      <div class="modal-header">
+        <h3 class="modal-title">Tips Mendapatkan Kerja Remote</h3>
+        <button type="button" class="icon-btn" onclick="closeModal('modalTips')" aria-label="Tutup">
+          <svg class="ico ico-sm"><use href="#ic-x"/></svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <ul class="step-list">
+          <li>Gunakan filter kata kunci spesifik + <strong>Remote</strong> di Glints, LinkedIn, dan Dealls.</li>
+          <li>Siapkan versi CV Bahasa Inggris lewat menu <strong>Translate</strong> &amp; <strong>Dokumen</strong>.</li>
+          <li>Soroti hasil terukur (angka, persentase, waktu) dan kolaborasi asynchronous.</li>
+          <li>Gunakan <strong>AI Tailoring</strong> untuk mencocokkan kata kunci JD tanpa mengarang fakta.</li>
+        </ul>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn-primary" onclick="closeModal('modalTips')">Siap Terapkan</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Migrasi Database (Dry-Run & Delta-Sync) -->
+  <div id="modalMigration" class="modal-backdrop hidden" onclick="closeModal('modalMigration')">
+    <div class="modal-dialog modal-lg" onclick="event.stopPropagation()">
+      <div class="modal-header">
+        <h3 class="modal-title">Migrasi &amp; Sinkronisasi Spreadsheet Lama</h3>
+        <button type="button" class="icon-btn" onclick="closeModal('modalMigration')" aria-label="Tutup">
+          <svg class="ico ico-sm"><use href="#ic-x"/></svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <p class="body-text">Spreadsheet lama <strong>tidak pernah diubah</strong> (hanya dibaca). Pencocokan memakai nama header dan upsert idempoten.</p>
+        <div class="field mt-md">
+          <label for="migSourceUrl">URL atau ID Spreadsheet Sumber</label>
+          <input id="migSourceUrl" type="text" placeholder="https://docs.google.com/spreadsheets/d/...">
+        </div>
+        <div class="btn-group mt-md">
+          <button type="button" class="btn-secondary" onclick="runMigrationPreview()">
+            <svg class="ico ico-xs"><use href="#ic-search"/></svg> Pindai (Dry-Run)
+          </button>
+          <button type="button" class="btn-primary" id="btnExecMigration" disabled onclick="runMigrationExecute()">
+            <svg class="ico ico-xs"><use href="#ic-database"/></svg> Jalankan Delta-Sync
+          </button>
+        </div>
+        <div id="migPreviewResult" class="mt-md"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Stack -->
+  <div id="toastStack" class="toast-stack" aria-live="polite" aria-atomic="true"></div>
+
+    <script src="./js/config.js?v=2.0.0"></script>
+  <script src="./js/api.js?v=2.0.0"></script>
+  <script src="./js/app.js?v=2.0.0"></script>
+  <script>
+    if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) {
+      window.addEventListener('load', function () {
+        navigator.serviceWorker.register('./sw.js?v=2.0.0').catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
+
